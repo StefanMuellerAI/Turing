@@ -60,7 +60,7 @@ export async function POST(req: Request) {
       try {
         const anthropicStream = await client.messages.create({
           model: MODEL,
-          max_tokens: 600,
+          max_tokens: 400,
           temperature: 1,
           system,
           messages,
